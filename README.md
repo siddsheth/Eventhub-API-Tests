@@ -15,7 +15,6 @@ EventHub API Automation Tests covers core API workflows such as:
 - user authentication
 - event creation, retrieval, update, and deletion
 - booking creation and lookup and deletion
--
 
 The project emphasizes reliability, maintainability, and readability, making it suitable for demonstrating API automation skills in a professional GitHub portfolio.
 
@@ -128,15 +127,6 @@ This project reflects commonly used API automation practices such as:
 - reusable test data builders
 - assertive validation of API responses
 - maintainable and readable test structure
-
-## Future Enhancements
-
-Potential improvements for this project include:
-- adding environment-based configuration
-- integrating CI/CD pipelines
-- adding more negative test scenarios
-- adding authentication token handling improvements
-- generating JUnit or Allure reporting
 
 ## License
 
